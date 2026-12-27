@@ -10,7 +10,7 @@ license: CC BY-SA 4.0
 # Enterprise AI Agents on LangGraph: A Field Guide — Production
 
 > **Part III of III — Expert.** Reading time: ~15–20 hours (extended-canon ongoing reference). Page count: ~250 pp.
-> **Author by-line:** Aaron Fulkerson, OPAQUE Systems. Full conflict disclosure: `CONFLICTS.md` at repo root.
+> **Author by-line:** Aaron Fulkerson. Full conflict disclosure: `CONFLICTS.md` at repo root.
 > **Editorial stance:** Aaron-with-known-POV. Zero product positioning in the body. The substrate-level-remediation observation at §3.6.15 is a category-level architectural fact, not a vendor pitch.
 > **Citation discipline:** Every factual claim carries one of ten evidence-class tags (§13 of the design spec). The strongest tag in this tier is `[primary-regulatory]` — the text of the regulation itself.
 > **NOT a procurement-evaluation document.** This is an educational reference for new SE / SC / PM hires and the broader practitioner community. Procurement decisions require independent vendor evaluation. See `CONFLICTS.md`.

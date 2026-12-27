@@ -5,7 +5,6 @@ type: book
 authors:
   - family-names: "Fulkerson"
     given-names: "Aaron"
-    affiliation: "OPAQUE Systems"
 repository-code: "https://github.com/AaronRoeF/enterprise-ai-agents-on-langgraph"
 url: "https://github.com/AaronRoeF/enterprise-ai-agents-on-langgraph"
 license: "CC-BY-SA-4.0"
